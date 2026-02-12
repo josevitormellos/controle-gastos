@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+
+# Node
+node_modules/
+dist/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
